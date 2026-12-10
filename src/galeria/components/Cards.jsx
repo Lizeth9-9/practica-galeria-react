@@ -1,6 +1,10 @@
+export const Cards = ({ foto }) => {
 
-export const Cards = () => {
-  return (
-    <div>Cards</div>
-  )
-}
+    return (
+        <article>
+            <h3>Titulo</h3>
+            <div>Foto</div>
+            <p>Src</p>
+        </article>
+    );
+};
