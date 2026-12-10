@@ -1,14 +1,12 @@
-import './App.css'
+import "./App.css";
+import { GaleriaPage } from "./galeria/pages/GaleriaPage";
 
 function App() {
-  
-
-  return (
-    <>
-    
-
-    </>
-  )
+    return (
+        <>
+            <GaleriaPage />
+        </>
+    );
 }
 
-export default App
+export default App;
