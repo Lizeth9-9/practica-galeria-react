@@ -1,15 +1,26 @@
-const categoria = [
-  { title: 'objeto 1', descripción: 'descripción objeto 1'},
-  { title: 'objeto 2', descripción: 'descripción objeto 2'},
-  { title: 'objeto 3', descripción: 'descripción objeto 3'},
-];
+
 export const Cards = ({ foto }) => {
 
     return (
         <article className="Card">
-            <h3>Titulo</h3>
-            <div>Foto</div>
-            <p>Src</p>
+
+            <div className="imagen">
+
+                <img src={foto.urls.small} alt={foto.alt_description} />
+            </div>
+
+            {
+
+                foto.user.name && <h3>Autor: {foto.user.name}</h3>
+            }
+
+
+
+            {
+                foto.description && <p>Descripcion:{foto.description}</p>
+
+            }
+
         </article>
     );
 };

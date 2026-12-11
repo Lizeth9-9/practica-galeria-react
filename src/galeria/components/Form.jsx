@@ -2,8 +2,7 @@ export const Form = ({ categorias, setCategorias }) => {
     const handleSubmit = (ev) => {
         ev.preventDefault();
 
-        const valorInput = ev.target.categoria.value;
-        // console.log(valorInput);
+        const valorInput = ev.target.categoria.value.trim().toUpperCase()
         setCategorias([valorInput, ...categorias]);
         ev.target.reset();
     };

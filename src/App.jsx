@@ -2,13 +2,27 @@ import "./App.css";
 import { GaleriaPage } from "./galeria/pages/GaleriaPage";
 
 function App() {
+
+
+
     return (
         <>
-       
-        // if URL pagina galeria, mostrar:
-            <GaleriaPage />
-        // if URL pagina contacto, mostrar:
-         
+            <header>
+                <h1>Practica React </h1>
+            </header>
+
+            <main>
+                <GaleriaPage />
+
+            </main>
+
+
+
+            <footer>
+                <p>Pie de pagina</p>
+            </footer>
+
+
         </>
     );
 }
