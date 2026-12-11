@@ -1,16 +1,17 @@
-export const Form = ({ categorias, setcategorias }) => {
+export const Form = ({ categorias, setCategorias }) => {
     const handleSubmit = (ev) => {
         ev.preventDefault();
 
         const valorInput = ev.target.categoria.value;
         // console.log(valorInput);
-        setcategorias([valorInput, ...categorias]);
+        setCategorias([valorInput, ...categorias]);
+        ev.target.reset();
     };
 
     return (
         <form action="" onSubmit={handleSubmit}>
             <input type="text" name="categoria" placeholder="Buscar" />
-            <button type="submit">Buscar</button>
+            <button className="botonSubmit" type="submit">Buscar</button>
         </form>
     );
 };
