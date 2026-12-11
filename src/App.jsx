@@ -3,8 +3,6 @@ import { GaleriaPage } from "./galeria/pages/GaleriaPage";
 
 function App() {
 
-
-
     return (
         <>
             <header>
@@ -19,7 +17,7 @@ function App() {
 
 
             <footer>
-                <p>Pie de pagina</p>
+                <p>Copyright © 2026 Team Two.</p>
             </footer>
 
 

@@ -1,26 +1,24 @@
+import styles from "./Cards.module.css";
 
 export const Cards = ({ foto }) => {
-
     return (
-        <article className="Card">
-
-            <div className="imagen">
-
+        <article className={styles.Cards}>
+            <div className={styles.imagen}>
                 <img src={foto.urls.small} alt={foto.alt_description} />
             </div>
 
-            {
+            {foto.user.name && (
+                <h3 className={styles.autor}>Autor: {foto.user.name}</h3>
+            )}
 
-                foto.user.name && <h3>Autor: {foto.user.name}</h3>
-            }
-
-
-
-            {
-                foto.description && <p>Descripcion:{foto.description}</p>
-
-            }
-
+            {foto.description && (
+                <p className={styles.descripcion}>
+                    Descripción: {foto.description}
+                </p>
+            )}
         </article>
+
+        
+
     );
 };

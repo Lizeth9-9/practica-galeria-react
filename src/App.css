@@ -1,0 +1,37 @@
+/* header, main, footer */
+
+#root {
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: var(--bg-primary);
+    padding: 20px 10px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 1rem;
+    font-weight: 600;
+    text-align:justify
+}
+
+main {
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+main h2 {
+    font-size: 2rem;
+    text-align: center;
+}
+
+footer {
+    background-color: var(--bg-primary);
+    padding: 10px;
+    text-align: center;
+    color: var(--text-secondary);
+    border-top: 1px solid var(--border-color);
+    font-size: 0.8rem;
+}

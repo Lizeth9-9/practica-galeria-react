@@ -1,0 +1,27 @@
+.formulario {
+    display: flex;
+    gap: 10px;
+    margin: 0 auto;
+}
+
+.inputCategoria {
+    flex: 1;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    padding: 10px 14px;
+    font-size: 0.95rem;
+    font-family: inherit;
+}
+
+.botonSubmit {
+    background-color: var(--accent-color);
+    color: var(--bg-primary);
+    border: none;
+    border-radius: var(--radius);
+    padding: 10px 20px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    font-family: inherit;
+}
