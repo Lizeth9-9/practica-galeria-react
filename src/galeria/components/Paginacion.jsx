@@ -3,10 +3,10 @@ import styles from "./Paginacion.module.css";
 
 export const Paginacion = ({ paginacion, setPaginacion, data }) => {
     console.log("data es:", data)
-    function handleBeforeClick() {
+    const handleBeforeClick = () => {
         paginacion > 1 && setPaginacion(paginacion - 1);
     }
-    function handleNextClick() {
+    const handleNextClick = () => {
         data?.length > 0 && setPaginacion(paginacion + 1);
     };
 
