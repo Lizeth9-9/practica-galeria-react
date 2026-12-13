@@ -2,19 +2,22 @@ import styles from "./Grid.module.css";
 import { useState } from "react";
 import { Cards } from "./Cards";
 import { useEffect } from "react";
+import { Paginacion } from "./Paginacion";
 
 //VARIABLES
 
 export const Grid = ({ categoria }) => {
     const [data, setData] = useState([]);
     const [error, setError] = useState(false);
+    const [paginacion, setPaginacion] = useState(1);
+    
     const envs = import.meta.env;
     // llamada api
 
     const llamadaApi = async () => {
         try {
             const respuesta = await fetch(
-                `${envs.VITE_URL_BASE_UNSPLASH}?query=${categoria}`,
+                `${envs.VITE_URL_BASE_UNSPLASH}?query=${categoria}&page=${paginacion}`,
                 {
                     method: "GET",
                     headers: {
@@ -38,7 +41,7 @@ export const Grid = ({ categoria }) => {
 
     useEffect(() => {
         llamadaApi();
-    }, [categoria]);
+    }, [categoria, paginacion]);
 
     return (
         <section className={styles.contenedor}>
@@ -53,7 +56,13 @@ export const Grid = ({ categoria }) => {
                         return <Cards key={foto.id} foto={foto} />;
                     })
                 )}
-            </div>
+            </div>  
+            <Paginacion paginacion={paginacion} setPaginacion={setPaginacion} data={data}/>          
+
         </section>
     );
 };
+
+ 
+
+ 

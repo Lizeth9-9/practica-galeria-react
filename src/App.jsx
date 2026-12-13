@@ -1,4 +1,5 @@
 import "./App.css";
+import { Paginacion } from "./galeria/components/Paginacion";
 import { GaleriaPage } from "./galeria/pages/GaleriaPage";
 
 function App() {

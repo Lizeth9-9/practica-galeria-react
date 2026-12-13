@@ -12,8 +12,8 @@ header {
 }
 
 header h1 {
-    font-size: 1rem;
-    font-weight: 600;
+    font-size: 0.7rem;
+    font-family: var(--font-sans);
     text-align:justify
 }
 
@@ -34,4 +34,31 @@ footer {
     color: var(--text-secondary);
     border-top: 1px solid var(--border-color);
     font-size: 0.8rem;
+}
+/*---------------------768px-------------------------*/
+@media screen and (min-width: 768px) {
+header h1 {
+    font-size: 1rem;
+}
+main h2 {
+    font-size: 2.3rem;
+}
+}
+/*---------------------992px-------------------------*/
+@media screen and (min-width: 992px) {
+header h1 {
+    font-size: 1.3rem;
+}
+main h2 {
+    font-size: 2.7rem;
+}
+}   
+/*---------------------1200px-------------------------*/
+@media screen and (min-width: 1200px) {
+header h1 {
+    font-size: 1.6rem;
+}
+main h2 {
+    font-size: 3rem;
+}
 }

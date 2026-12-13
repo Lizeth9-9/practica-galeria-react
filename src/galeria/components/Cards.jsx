@@ -18,7 +18,5 @@ export const Cards = ({ foto }) => {
             )}
         </article>
 
-        
-
     );
 };
