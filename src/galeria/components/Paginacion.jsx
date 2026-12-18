@@ -2,7 +2,6 @@ import styles from "./Paginacion.module.css";
 
 
 export const Paginacion = ({ paginacion, setPaginacion, data }) => {
-    console.log("data es:", data)
     const handleBeforeClick = () => {
         paginacion > 1 && setPaginacion(paginacion - 1);
     }

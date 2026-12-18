@@ -22,7 +22,7 @@ export const Grid = ({ categoria }) => {
                     method: "GET",
                     headers: {
                         Authorization: `Client-ID ${envs.VITE_ACCESS_KEY}`,
-                        //utilizar .env para ocultar key
+                        
                     },
                 },
             );
@@ -31,7 +31,7 @@ export const Grid = ({ categoria }) => {
                 throw "Hay error";
             }
             const datos = await respuesta.json();
-            setData(datos.results);
+            setData(daos.results);
             setError(false);
         } catch (error) {
             setError(true);

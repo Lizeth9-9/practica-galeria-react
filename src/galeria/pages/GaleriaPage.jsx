@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { Form } from "../components/Form";
 import { Grid } from "../components/Grid";
-import { Paginacion } from "../components/Paginacion";
 
 
 export const GaleriaPage = () => {
@@ -30,3 +29,4 @@ export const GaleriaPage = () => {
         </>
     );
 };
+
